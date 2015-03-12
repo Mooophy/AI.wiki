@@ -4,3 +4,7 @@ Welcome to the 159302 wiki!
 ```css
 nmake -f makefile 
 ```
+or:
+```css
+nmake 
+```
