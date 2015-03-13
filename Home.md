@@ -20,5 +20,5 @@ Hence, DFS + Visited List is not good enough to handle such problem. Next step :
 
 * PDS + Visited List to process `{source = 876543210, goal = 0123456789}`
 
-result
+result:
 >LLUURRDDLLUURRDDLLUURRDDLLUU
